@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - MateusTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Mateus<span>Tech</span></div>
+        <nav>
+            <a href="index.html">Produtos</a>
+            <a href="carrinho.html" class="cart-link">
+                Carrinho <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Seu Carrinho</h1>
+        <div class="cart-container">
+            <div id="cart-items">
+                </div>
+            <div class="cart-summary">
+                <h3>Total: R$ <span id="cart-total">0.00</span></h3>
+                <button class="btn checkout-btn" onclick="finalizarCompra()">Finalizar Compra</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Mateus Henrique &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
